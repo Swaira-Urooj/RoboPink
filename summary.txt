@@ -1,0 +1,69 @@
+Python 3.13.18 on Linux x86_64
+size scenario algorithm | median expanded | median ms | mean ms | peak KiB | success | path
+20 initial Dijkstra | 314.5 | 0.327 | 0.325 | 61.0 | 30/30 | 38.0
+20 initial A* | 61.5 | 0.116 | 0.128 | 14.5 | 30/30 | 38.0
+20 initial D* Lite | 218.0 | 2.159 | 2.165 | 26.5 | 30/30 | 38.0
+20 block_near_robot Dijkstra | 313.0 | 0.336 | 0.316 | - | 29/30 | 29.0
+20 block_near_robot A* | 49.0 | 0.095 | 0.098 | - | 29/30 | 29.0
+20 block_near_robot D* Lite | 1.5 | 0.080 | 0.248 | - | 29/30 | 29.0
+20 block_near_goal Dijkstra | 313.5 | 0.327 | 0.319 | - | 25/30 | 29.0
+20 block_near_goal A* | 65.5 | 0.130 | 0.187 | - | 25/30 | 29.0
+20 block_near_goal D* Lite | 5.5 | 0.137 | 0.645 | - | 25/30 | 29.0
+20 block_off_route Dijkstra | 313.0 | 0.336 | 0.328 | - | 30/30 | 29.0
+20 block_off_route A* | 50.0 | 0.096 | 0.102 | - | 30/30 | 29.0
+20 block_off_route D* Lite | 0.0 | 0.062 | 0.062 | - | 30/30 | 29.0
+20 remove_obstacle Dijkstra | 315.5 | 0.324 | 0.326 | - | 30/30 | 29.0
+20 remove_obstacle A* | 43.0 | 0.092 | 0.099 | - | 30/30 | 29.0
+20 remove_obstacle D* Lite | 1.0 | 0.073 | 0.108 | - | 30/30 | 29.0
+20 no_route Dijkstra | 314.5 | 0.326 | 0.313 | - | 0/30 | -1.0
+20 no_route A* | 314.5 | 0.539 | 0.519 | - | 0/30 | -1.0
+20 no_route D* Lite | 217.0 | 2.845 | 2.840 | - | 0/30 | -1.0
+40 initial Dijkstra | 1278.0 | 1.319 | 1.280 | 242.3 | 30/30 | 78.0
+40 initial A* | 151.0 | 0.283 | 0.337 | 32.6 | 30/30 | 78.0
+40 initial D* Lite | 827.5 | 7.782 | 7.622 | 106.3 | 30/30 | 78.0
+40 block_near_robot Dijkstra | 1277.0 | 1.345 | 1.289 | - | 30/30 | 59.0
+40 block_near_robot A* | 125.0 | 0.217 | 0.259 | - | 30/30 | 59.0
+40 block_near_robot D* Lite | 1.0 | 0.123 | 0.321 | - | 30/30 | 59.0
+40 block_near_goal Dijkstra | 1275.5 | 1.321 | 1.302 | - | 26/30 | 59.0
+40 block_near_goal A* | 191.5 | 0.315 | 0.584 | - | 26/30 | 59.0
+40 block_near_goal D* Lite | 18.0 | 0.292 | 2.294 | - | 26/30 | 59.0
+40 block_off_route Dijkstra | 1277.0 | 1.379 | 1.299 | - | 30/30 | 59.0
+40 block_off_route A* | 128.0 | 0.224 | 0.275 | - | 30/30 | 59.0
+40 block_off_route D* Lite | 0.0 | 0.114 | 0.114 | - | 30/30 | 59.0
+40 remove_obstacle Dijkstra | 1279.0 | 1.302 | 1.293 | - | 30/30 | 59.0
+40 remove_obstacle A* | 128.0 | 0.220 | 0.256 | - | 30/30 | 59.0
+40 remove_obstacle D* Lite | 1.0 | 0.113 | 0.187 | - | 30/30 | 59.0
+40 no_route Dijkstra | 1275.5 | 1.346 | 1.252 | - | 0/30 | -1.0
+40 no_route A* | 1275.5 | 2.158 | 2.056 | - | 0/30 | -1.0
+40 no_route D* Lite | 826.5 | 10.088 | 10.196 | - | 0/30 | -1.0
+80 initial Dijkstra | 5114.0 | 5.041 | 5.602 | 969.5 | 30/30 | 158.0
+80 initial A* | 557.5 | 0.888 | 1.132 | 129.4 | 30/30 | 158.0
+80 initial D* Lite | 3257.0 | 26.897 | 30.427 | 418.29999999999995 | 30/30 | 158.0
+80 block_near_robot Dijkstra | 5113.0 | 5.051 | 5.870 | - | 30/30 | 119.0
+80 block_near_robot A* | 515.0 | 0.799 | 1.017 | - | 30/30 | 119.0
+80 block_near_robot D* Lite | 2.0 | 0.382 | 1.581 | - | 30/30 | 119.0
+80 block_near_goal Dijkstra | 5111.5 | 5.150 | 6.065 | - | 25/30 | 119.0
+80 block_near_goal A* | 635.5 | 1.159 | 2.415 | - | 25/30 | 119.0
+80 block_near_goal D* Lite | 9.0 | 0.483 | 6.987 | - | 25/30 | 119.0
+80 block_off_route Dijkstra | 5113.0 | 5.338 | 6.129 | - | 30/30 | 119.0
+80 block_off_route A* | 515.5 | 0.814 | 1.057 | - | 30/30 | 119.0
+80 block_off_route D* Lite | 0.0 | 0.254 | 0.284 | - | 30/30 | 119.0
+80 remove_obstacle Dijkstra | 5115.0 | 5.040 | 5.912 | - | 30/30 | 119.0
+80 remove_obstacle A* | 521.5 | 0.892 | 1.057 | - | 30/30 | 119.0
+80 remove_obstacle D* Lite | 1.0 | 0.286 | 0.313 | - | 30/30 | 119.0
+80 no_route Dijkstra | 5111.0 | 5.035 | 6.052 | - | 0/30 | -1.0
+80 no_route A* | 5111.0 | 8.113 | 9.638 | - | 0/30 | -1.0
+80 no_route D* Lite | 3256.0 | 37.556 | 41.263 | - | 0/30 | -1.0
+
+Event-triggered policy (A* rows): kept route when change misses it
+20 block_off_route: skipped replans 30/30, suboptimal 0, max extra steps 0, no-route 0
+20 remove_obstacle: skipped replans 30/30, suboptimal 0, max extra steps 0, no-route 0
+40 block_off_route: skipped replans 30/30, suboptimal 0, max extra steps 0, no-route 0
+40 remove_obstacle: skipped replans 30/30, suboptimal 0, max extra steps 0, no-route 0
+80 block_off_route: skipped replans 30/30, suboptimal 0, max extra steps 0, no-route 0
+80 remove_obstacle: skipped replans 30/30, suboptimal 0, max extra steps 0, no-route 0
+
+Shortcut test (route not replanned because the change is off the route)
+20x20: kept route 47 steps, optimal 19 steps, penalty 28
+40x40: kept route 97 steps, optimal 39 steps, penalty 58
+80x80: kept route 197 steps, optimal 79 steps, penalty 118
